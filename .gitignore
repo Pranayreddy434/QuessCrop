@@ -1,0 +1,21 @@
+# Java / Maven
+backend/target/
+backend/data/
+backend/*.log
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/*.log
+
+# Local tooling
+.idea/
+.vscode/
+*.iml
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Workspace automation artifacts
+.github/modernize/
